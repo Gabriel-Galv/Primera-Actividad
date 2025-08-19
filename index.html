@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera Web</title>
+    <style> table, th, td {
+
+        border: 1px solid black;
+
+    }
+    </style>
+</head>
+<body>
+    <center>
+    <h1>
+        Mi primer Pagina Web
+    </h1>
+    <h2>
+        Esta es una prueba
+    </h2>
+    </center>
+    <p>Esta es una pequeña <span style="color: red;">prueba diagnostica</span> acerca de los aprendizajes del video</p>
+    <p>Que mando el profesor y que se entrega el dia 19/08/2025</p>
+
+    <hr>
+    <Center>
+        <h2>Al Finalizar</h2>
+    </Center>
+    <p>Al Finalizar se subira este codigo a un repositorio en git que se compartira</p>
+
+    <!--Este es una de las formas en las que se puede colocar un comentario
+    para futuros desarrollos-->
+
+    <p>Con este texto puedes ir a <a target="_blank" href="https://www.google.com"> google</a></p>
+    <img src="img/Imagen1.jpg" width="350" />
+    <hr>
+    <center>
+        <h2>
+            Este es un pequeño formulario en HTML
+        </h2>
+    </center>
+
+    <form action="/formulario" method="post">
+        <label for="Nombre">Nombre</label>
+        <input value="Julian" type="text" id="Nombre" name="Nombre" placeholder="Nombre" />
+        <br>
+        <label for="Edad">Edad</label>
+        <input type="number" id="Edad" name="Edad" placeholder="Edad" />
+        <br>
+        <label for="comentario">Comentario</label> <br>
+        <textarea cols="50" rows="10" name="comentario" id="comentario" placeholder="comentario"></textarea>
+        <br>
+        <button type="button">Tipo button</button>
+        <button type="reset">Tipo reset</button> <!--Dejamos los valores preestablecidos-->
+        <button type="submit">Tipo submit</button>
+    </form>
+
+    <hr>
+    <center>
+        <h2>
+            Listas
+        </h2>
+    </center>
+
+    <h3>Lista no ordenada</h3> 
+    <ul>
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+    </ul>
+    <h3>Lista ordenada</h3>
+    <ol>
+        <li value="10">Elemento 5</li>
+        <li>Elemento 6</li>
+        <li>Elemento 7</li>
+        <li>Elemento 8</li>
+        <li>
+            <ol>
+                <li style="list-style-type: lower-greek;">SubElemento 1</li>
+                <li style="list-style-type: lower-greek;">SubElemento 2</li>
+                <li style="list-style-type: lower-greek;">SubElemento 3</li>
+            </ol>
+        </li>
+    </ol>
+
+    <hr>
+    <center>
+        <h2>
+            Tablas
+        </h2>
+    </center>
+    <table style="width: 500px;">
+        <tr>
+            <th>Producto</th>
+            <th>Precion</th>
+        </tr>
+        </thead>
+        <tr>
+            <td>Audifonos</td>
+            <td>$500.00</td>
+        </tr>
+        <tr>
+            <td>Celular</td>
+            <td>$1000.00</td>
+        </tr>
+        <tr>
+            <td>Laptop</td>
+            <td>$5000.00</td>
+        </tr>
+    </table>
+</body>
+</html>
